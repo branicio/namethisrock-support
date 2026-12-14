@@ -304,7 +304,7 @@ img { display: block; max-width: 100%; }
 }
 
 .doc-body h3 { margin-block-start: 1.1rem; }
-.doc-body p + p, .doc-body h3 + p { margin-block-start: .65rem; }
+.doc-body p + p, .doc-body h3 + p, .doc-body ul + p, .doc-body p + details { margin-block-start: .65rem; }
 
 .callout, .contact-box {
   padding: clamp(1.05rem, 3vw, 1.75rem);
